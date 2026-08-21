@@ -1,3 +1,5 @@
+
+
 # Qing-Gateway
 
 [![codecov](https://codecov.io/gh/conghuhu/qing-gateway/branch/main/graph/badge.svg?token=P68V7B123U)](https://codecov.io/gh/conghuhu/qing-gateway)
@@ -42,7 +44,7 @@
    修改qing-gateway/qing-server/src/main/resources/application-dev.yml或application-prod.yml，将qing-server中的    redis连接地址配好
 4. 在qing-server路径下运行 mvn clean package 和 java -jar ./qing-server/target/server.jar, 网关单节点启动成功。
 5. 在qing-admin路径下运行 mvn clean package 和 java -jar ./qing-admin/target/qing_admin.jar ,网关管理平台启动成功。
-6. 进入qing-gateway-front,运行 yarn 和 yarn run start，启动网关管理平台前端界面。
+6. 进入qing-gateway-front,运行 pnpm install 和 pnpm start，启动网关管理平台前端界面。
 7. 浏览器打开localhost:8080/static/index.html，看到下图登录界面，则说明成功。默认账号密码是admin,123456。
 ```
 
